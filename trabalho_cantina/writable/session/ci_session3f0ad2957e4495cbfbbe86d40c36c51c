@@ -1,0 +1,1 @@
+__ci_last_regenerate|i:1782855587;_ci_previous_url|s:39:"http://localhost/trabalho_cantina/login";erros|s:21:"Credenciais invalidas";__ci_vars|a:2:{s:5:"erros";s:3:"old";s:13:"_ci_old_input";s:3:"old";}_ci_old_input|a:2:{s:3:"get";a:0:{}s:4:"post";a:3:{s:14:"csrf_test_name";s:32:"66428f99f097a1e9a047fb6b81ffb9a8";s:5:"email";s:17:"admin@totem.local";s:5:"senha";s:6:"123456";}}

@@ -1,0 +1,57 @@
+ERROR - 2026-06-23 23:16:18 --> Table 'produtos' already exists
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('CREATE TABLE `produtos` (
+	`id` INT(11) UNSIGNED NOT NULL AUTO_INCREMENT,
+	`nome` VARCHAR(100) NOT NULL,
+	`preco` DECIMAL(8,2) NOT NULL,
+	`foto` VARCHAR(255) NULL,
+	`tipo` VARCHAR(100) NOT NULL,
+	`disponivel` BOOLEAN NOT NULL DEFAULT 1,
+	`created_at` datetime NULL,
+	`updated_at` datetime NULL,
+	CONSTRAINT `pk_produtos` PRIMARY KEY(`id`)
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `produtos` (
+	`id` INT(11) UNSIGNED NOT NULL AUTO_INCREMENT,
+	`nome` VARCHAR(100) NOT NULL,
+	`preco` DECIMAL(8,2) NOT NULL,
+	`foto` VARCHAR(255) NULL,
+	`tipo` VARCHAR(100) NOT NULL,
+	`disponivel` BOOLEAN NOT NULL DEFAULT 1,
+	`created_at` datetime NULL,
+	`updated_at` datetime NULL,
+	CONSTRAINT `pk_produtos` PRIMARY KEY(`id`)
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `produtos` (
+	`id` INT(11) UNSIGNED NOT NULL AUTO_INCREMENT,
+	`nome` VARCHAR(100) NOT NULL,
+	`preco` DECIMAL(8,2) NOT NULL,
+	`foto` VARCHAR(255) NULL,
+	`tipo` VARCHAR(100) NOT NULL,
+	`disponivel` BOOLEAN NOT NULL DEFAULT 1,
+	`created_at` datetime NULL,
+	`updated_at` datetime NULL,
+	CONSTRAINT `pk_produtos` PRIMARY KEY(`id`)
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci')
+ 4 SYSTEMPATH\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `produtos` (
+	`id` INT(11) UNSIGNED NOT NULL AUTO_INCREMENT,
+	`nome` VARCHAR(100) NOT NULL,
+	`preco` DECIMAL(8,2) NOT NULL,
+	`foto` VARCHAR(255) NULL,
+	`tipo` VARCHAR(100) NOT NULL,
+	`disponivel` BOOLEAN NOT NULL DEFAULT 1,
+	`created_at` datetime NULL,
+	`updated_at` datetime NULL,
+	CONSTRAINT `pk_produtos` PRIMARY KEY(`id`)
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci')
+ 5 APPPATH\Database\Migrations\2026-06-01-210000_TabelaProdutos.php(23): CodeIgniter\Database\Forge->createTable('produtos')
+ 6 SYSTEMPATH\Database\MigrationRunner.php(1014): App\Database\Migrations\TabelaProdutos->up()
+ 7 SYSTEMPATH\Database\MigrationRunner.php(202): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+ 8 SYSTEMPATH\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(null)
+ 9 SYSTEMPATH\CLI\SignalTrait.php(245): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+10 SYSTEMPATH\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+11 SYSTEMPATH\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run([])
+12 SYSTEMPATH\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', [])
+13 SYSTEMPATH\Boot.php(442): CodeIgniter\CLI\Console->run()
+14 SYSTEMPATH\Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+15 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))

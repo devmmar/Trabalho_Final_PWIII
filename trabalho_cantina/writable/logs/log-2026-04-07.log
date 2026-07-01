@@ -1,0 +1,189 @@
+CRITICAL - 2026-04-07 18:48:33 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "welcome_message.php"
+[Method: GET, Route: /]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('welcome_message.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('welcome_message', [], true)
+ 3 APPPATH\Controllers\Home.php(9): view('welcome_message')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-07 18:50:23 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "welcome_message.php"
+[Method: GET, Route: /]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('welcome_message.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('welcome_message', [], true)
+ 3 APPPATH\Controllers\Home.php(9): view('welcome_message')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-07 18:50:58 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "pages/lanches/index.php"
+[Method: GET, Route: admin/lanches]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('pages/lanches/index.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/lanches/index', [], true)
+ 3 APPPATH\Controllers\LancheController.php(25): view('pages/lanches/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\LancheController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LancheController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-07 18:51:21 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layouts/template.php"
+[Method: GET, Route: admin/lanches]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layouts/template.php')
+ 2 SYSTEMPATH\View\View.php(254): CodeIgniter\View\View->render('layouts/template', [], true)
+ 3 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/lanches/index', [], true)
+ 4 APPPATH\Controllers\LancheController.php(25): view('pages/lanches/index', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\LancheController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LancheController))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-07 22:22:35 --> Error: Typed property App\Controllers\LancheController::$model must not be accessed before initialization
+[Method: GET, Route: admin/lanches]
+in APPPATH\Controllers\LancheController.php on line 19.
+ 1 SYSTEMPATH\CodeIgniter.php(921): App\Controllers\LancheController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-07 22:52:02 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layouts/template.php"
+[Method: GET, Route: admin/lanches]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layouts/template.php')
+ 2 SYSTEMPATH\View\View.php(254): CodeIgniter\View\View->render('layouts/template', null, true)
+ 3 SYSTEMPATH\Pager\Pager.php(130): CodeIgniter\View\View->render('pager/template_pager')
+ 4 SYSTEMPATH\Pager\Pager.php(87): CodeIgniter\Pager\Pager->displayLinks('default', 'template_pager')
+ 5 APPPATH\Views\pages\lanches\index.php(52): CodeIgniter\Pager\Pager->links('default', 'template_pager')
+ 6 SYSTEMPATH\View\View.php(238): include('C:\\xampp\\htdocs\\paginacao\\app\\Views\\pages\\lanches\\index.php')
+ 7 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/lanches/index', [], true)
+ 9 APPPATH\Controllers\LancheController.php(29): view('pages/lanches/index', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\LancheController->index()
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LancheController))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-07 22:52:26 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layouts/template.php"
+[Method: GET, Route: admin/lanches]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layouts/template.php')
+ 2 SYSTEMPATH\View\View.php(254): CodeIgniter\View\View->render('layouts/template', null, true)
+ 3 SYSTEMPATH\Pager\Pager.php(130): CodeIgniter\View\View->render('pager/template_pager')
+ 4 SYSTEMPATH\Pager\Pager.php(87): CodeIgniter\Pager\Pager->displayLinks('default', 'template_pager')
+ 5 APPPATH\Views\pages\lanches\index.php(46): CodeIgniter\Pager\Pager->links('default', 'template_pager')
+ 6 SYSTEMPATH\View\View.php(238): include('C:\\xampp\\htdocs\\paginacao\\app\\Views\\pages\\lanches\\index.php')
+ 7 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/lanches/index', [], true)
+ 9 APPPATH\Controllers\LancheController.php(29): view('pages/lanches/index', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\LancheController->index()
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LancheController))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-07 22:52:47 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "pager\template_pager.php"
+[Method: GET, Route: admin/lanches]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('pager\\template_pager.php')
+ 2 SYSTEMPATH\Pager\Pager.php(130): CodeIgniter\View\View->render('pager\\template_pager')
+ 3 SYSTEMPATH\Pager\Pager.php(87): CodeIgniter\Pager\Pager->displayLinks('default', 'template_pager')
+ 4 APPPATH\Views\pages\lanches\index.php(52): CodeIgniter\Pager\Pager->links('default', 'template_pager')
+ 5 SYSTEMPATH\View\View.php(238): include('C:\\xampp\\htdocs\\paginacao\\app\\Views\\pages\\lanches\\index.php')
+ 6 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 7 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/lanches/index', [], true)
+ 8 APPPATH\Controllers\LancheController.php(29): view('pages/lanches/index', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\LancheController->index()
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LancheController))
+11 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-07 23:09:12 --> ErrorException: Undefined variable $busca
+[Method: GET, Route: admin/lanches]
+in APPPATH\Views\pages\lanches\index.php on line 22.
+ 1 APPPATH\Views\pages\lanches\index.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $busca', 'C:\\xampp\\htdocs\\paginacao\\app\\Views\\pages\\lanches\\index.php', 22)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\xampp\\htdocs\\paginacao\\app\\Views\\pages\\lanches\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/lanches/index', [], true)
+ 5 APPPATH\Controllers\LancheController.php(29): view('pages/lanches/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\LancheController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LancheController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-07 23:09:24 --> ParseError: syntax error, unexpected token "else", expecting end of file
+[Method: GET, Route: admin/lanches]
+in APPPATH\Views\pages\lanches\index.php on line 71.
+ 1 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/lanches/index', [], true)
+ 3 APPPATH\Controllers\LancheController.php(29): view('pages/lanches/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\LancheController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LancheController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-07 23:11:36 --> ErrorException: Undefined variable $busca
+[Method: GET, Route: admin/lanches]
+in APPPATH\Controllers\LancheController.php on line 28.
+ 1 APPPATH\Controllers\LancheController.php(28): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $busca', 'C:\\xampp\\htdocs\\paginacao\\app\\Controllers\\LancheController.php', 28)
+ 2 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\LancheController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LancheController))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-07 23:12:11 --> ErrorException: Undefined variable $busca
+[Method: GET, Route: admin/lanches]
+in APPPATH\Views\pages\lanches\index.php on line 22.
+ 1 APPPATH\Views\pages\lanches\index.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $busca', 'C:\\xampp\\htdocs\\paginacao\\app\\Views\\pages\\lanches\\index.php', 22)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\xampp\\htdocs\\paginacao\\app\\Views\\pages\\lanches\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/lanches/index', [], true)
+ 5 APPPATH\Controllers\LancheController.php(35): view('pages/lanches/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\LancheController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LancheController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-07 23:12:15 --> ErrorException: Undefined variable $busca
+[Method: GET, Route: admin/lanches]
+in APPPATH\Views\pages\lanches\index.php on line 22.
+ 1 APPPATH\Views\pages\lanches\index.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $busca', 'C:\\xampp\\htdocs\\paginacao\\app\\Views\\pages\\lanches\\index.php', 22)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\xampp\\htdocs\\paginacao\\app\\Views\\pages\\lanches\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/lanches/index', [], true)
+ 5 APPPATH\Controllers\LancheController.php(35): view('pages/lanches/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\LancheController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LancheController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-07 23:12:22 --> ErrorException: Undefined variable $busca
+[Method: GET, Route: admin/lanches]
+in APPPATH\Views\pages\lanches\index.php on line 22.
+ 1 APPPATH\Views\pages\lanches\index.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $busca', 'C:\\xampp\\htdocs\\paginacao\\app\\Views\\pages\\lanches\\index.php', 22)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\xampp\\htdocs\\paginacao\\app\\Views\\pages\\lanches\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/lanches/index', [], true)
+ 5 APPPATH\Controllers\LancheController.php(35): view('pages/lanches/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\LancheController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LancheController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
